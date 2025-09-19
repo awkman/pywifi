@@ -177,7 +177,7 @@ class WifiUtil():
             True)
         network_summary = network_summary[:-1].split('\n')
         if len(network_summary) == 1:
-            return networks
+            return True
 
         for l in network_summary[1:]:
             network_ids.append(l.split()[0])
